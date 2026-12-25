@@ -2,6 +2,16 @@
 // 缺失的卷、期、页码与 DOI 留空即可，页面会自动省略。
 window.PUBLICATIONS = [
   {
+    id: "li2026vehicles", year: 2026, linkDoi: false,
+    title: "Data-Driven Fault-Tolerant H∞ Cooperative Output Regulation for Unknown Heterogeneous Autonomous Vehicles",
+    bibTitle: "Data-Driven Fault-Tolerant {$H_{\\infty}$} Cooperative Output Regulation for Unknown Heterogeneous Autonomous Vehicles",
+    authors: ["Dongdong Li", "Zihan Chen", "Guangjing Song", "Jiuxiang Dong"],
+    journal: "IEEE Transactions on Vehicular Technology", volume: "", number: "", pages: "", doi: "10.1109/TVT.2026.3768230",
+    url: "https://vtsociety.org/publication/ieee-transactions-vehicular-technology",
+    tags: ["multiagent", "learning"], keywords: ["自动驾驶车辆", "H∞ 协同输出调节", "容错控制"],
+    summary: "针对动力学未知的异构自动驾驶车辆，利用输入和状态数据学习反馈增益，使车辆在执行器发生故障时仍能跟踪领航车，并满足给定的 H∞ 扰动衰减指标"
+  },
+  {
     id: "chen2026switching", year: 2026,
     title: "Switching Learning for Multi-Player Optimal H∞ Cooperative Output Regulation in Stochastic Singularly Perturbed Multi-Agent Systems",
     bibTitle: "Switching Learning for Multi-Player Optimal {$H_{\\infty}$} Cooperative Output Regulation in Stochastic Singularly Perturbed Multi-Agent Systems",
